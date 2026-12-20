@@ -124,3 +124,56 @@ Game ranks, where supported, are self-reported by users rather than automaticall
 ## 7. Definition of Success
 
 The product should allow an adult PC gamer to create a profile, discover relevant gamers, establish friendships, and communicate with them reliably through a single platform.
+
+## 8. Tech Stack
+
+CityGamers is built with the **PERN stack** (PostgreSQL, Express, React, Node.js), using **TypeScript** across both frontend and backend.
+
+### 8.1 Frontend
+
+- **React** with **TypeScript**, bundled with **Vite**.
+- **React Router** for client-side routing and protected routes.
+- **Tailwind CSS** for responsive styling.
+- **TanStack Query (React Query)** for fetching and caching server data.
+- **Axios** for API requests.
+- **Socket.IO Client** for real-time messaging and notifications.
+
+### 8.2 Backend
+
+- **Node.js** with **Express** and **TypeScript**.
+- **PostgreSQL** as the primary database, accessed with raw SQL through **node-postgres (`pg`)**.
+- SQL schema and migrations written as versioned `.sql` files (or **node-pg-migrate**).
+- **Zod** for request validation.
+- **Socket.IO** for real-time direct messages and notifications.
+
+### 8.3 Authentication and Security
+
+- **bcrypt** for password hashing.
+- **JWT** stored in **httpOnly cookies** for session handling.
+- Auth middleware to protect private routes.
+- **CORS** configured for the frontend origin only.
+- Server-side enforcement of the 18+ age requirement.
+
+### 8.4 File Storage
+
+- **Cloudinary** (or similar) for profile picture uploads.
+
+### 8.5 Tooling
+
+- **Git and GitHub** for version control.
+- **ESLint** and **Prettier** for code quality.
+- **dotenv** for environment variables.
+- **Postman** or **Thunder Client** for API testing.
+
+### 8.6 Deployment (Planned)
+
+- **Frontend:** Vercel
+- **Backend:** Render (or Railway)
+- **Database:** Neon (managed PostgreSQL)
+
+## Developer Context
+
+- Solo project, built manually (no copy-paste vibecoding) to become confident in full-stack development, especially backend.
+- First project after finishing basic frontend, backend, and PostgreSQL tutorials.
+- Goal: a strong resume project for full-stack job applications.
+- Stack: PERN + TypeScript, raw SQL with `pg`. AI is used only when stuck.
