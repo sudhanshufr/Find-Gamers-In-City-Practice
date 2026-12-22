@@ -33,13 +33,14 @@ Every user has a customizable gaming profile containing:
 - Age and city.
 - Bio.
 - Selected games.
+- Gaming Preferences.
 
 Users can view other gamers' profiles.
 
 ### 3.3 Game Management
 
 - Browse and select games from the platform's game catalogue.
-- Select up to 10 games on a profile. (In MVP, There will be only 4 games : Valorant, Apex Legends, CS:GO, Among Us, Rust)
+- Select up to 10 games on a profile. (In MVP, There will be only 5 games : Valorant, Apex Legends, CS:GO, Among Us, Rust)
 - Users can select gaming preferences to describe the types of games they enjoy, such as FPS & Battle Royale, Single-Player & Story, and Casual, Cozy & Party.
 - Display gaming preferences.
 - Users can mark up to 3 selected games as their favourite games.
