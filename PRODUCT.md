@@ -33,7 +33,6 @@ Every user has a customizable gaming profile containing:
 - Age and city.
 - Bio.
 - Selected games.
-- Gaming Preferences.
 
 Users can view other gamers' profiles.
 
@@ -55,7 +54,6 @@ Users can discover other gamers through:
 - Search by username.
 - Filter by games.
 - Optional age-range filter.
-- Gaming preferences.
 
 Users should be able to find people with similar gaming interests.
 

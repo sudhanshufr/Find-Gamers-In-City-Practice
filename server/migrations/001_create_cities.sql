@@ -1,0 +1,6 @@
+CREATE TABLE cities(
+    id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    name VARCHAR(100) NOT NULL CHECK (TRIM(name) <> ''),
+    state VARCHAR(100) NOT NULL CHECK (TRIM(state) <> ''),
+    UNIQUE (name, state)
+);
