@@ -1,0 +1,6 @@
+CREATE TABLE users(
+    id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    email VARCHAR(254) NOT NULL UNIQUE CHECK (email = LOWER(TRIM(email)) AND email <> ''),
+    password_hash TEXT NOT NULL,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
